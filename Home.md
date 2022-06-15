@@ -14,11 +14,11 @@ Bienvenido a la wiki del TFG de Raquel
 # Manual de usuario:
 
 # Enlaces importantes:
-1. [_Markdown_](https://markdown.es)
-2. [_Python_](https://python.org)
-3. [_W3Schools_]()https://w3schools.com/python/)
-4.[_Universidad_Rey_Juan_Carlos_de_Madrid](https://urjc.es/)
-5.[_Escuela_Técnica_Superior_de_Ingeniería_de_Telecomunicaciones (URJC)](https://urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+1. [Markdown](https://markdown.es)
+2. [Python](https://python.org)
+3. [W3Schools]()https://w3schools.com/python/)
+4. [Universidad Rey Juan Carlos de Madrid](https://urjc.es/)
+5. [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
 # Licencia
 
