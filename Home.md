@@ -16,7 +16,7 @@ Bienvenido a la wiki del TFG de Raquel
 # Enlaces importantes:
 1. [Markdown](https://markdown.es)
 2. [Python](https://python.org)
-3. [W3Schools]()https://w3schools.com/python/)
+3. [W3Schools](https://w3schools.com/python/)
 4. [Universidad Rey Juan Carlos de Madrid](https://urjc.es/)
 5. [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
