@@ -1,7 +1,8 @@
 Bienvenido a la wiki del TFG de Raquel
 
 # Portada
-![portada](https://github.com/raquelgalan/wiki_TFG/fotos/fondo.jpg)
+![portada](https://github.com/raquelgalan/TFG/wiki_TFG/fotos/fondo.jpg)
+
 
 # Índice de contenido  
 * [Documentación técnica](https://github.com/raquelgalan/TFG/wiki#documentación-técnica)
