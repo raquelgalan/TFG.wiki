@@ -23,4 +23,4 @@ Bienvenido a la wiki del TFG de Raquel
 
 # Licencia
 
-![Licencia](https://github.com/raquelgalan/wiki_TFG/fotos/attribution-share-alike-creative-commons-license.png)
+![Licencia](https://github.com/raquelgalan/TFG/blob/main/fotos/attribution-share-alike-creative-commons-license.png)
