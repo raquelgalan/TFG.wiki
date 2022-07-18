@@ -11,6 +11,33 @@ Bienvenido a la wiki del TFG de Raquel
 * [Licencia](https://github.com/raquelgalan/TFG/wiki#licencia)
 
 # Documentación técnica:
+Los diferentes programas consisten en el cálculo del Aislamiento a Ruido Aéreo y a Ruido de Impactos.  
+Para poder ejecutar cualquiera de los programas se necesita tener instalado el intérprete de *Python*, para ello se facilita el siguiente enlace:
+
+```python
+https://www.python.org/downloads/
+```
+La versión actualizada de *Python* es la **3**.  
+Como se han utilizado dos librerías también se requiere la instalación de la librería *OpenPYXL* 
+```python
+https://pypi.org/project/openpyxl/
+```
+y la librería *Matplotlib*
+```python
+https://matplotlib.org/stable/users/installing.html
+```
+Se han creado diferentes programas diferenciando el Aislamiento a Ruido Aéreo, Aislamiento a Ruido de Impacto y el Tiempo de Reverberación. También se tiene en cuenta los procedimientos de Baja Frecuencia del Aislamiento a Ruido Aéreo y a Ruido de Impactos.  
+Los programas creados son:
+*Aereo_Cocina.py
+*Aereo_Escaleras.py
+*Aereo_Hab_Inf.py
+*Aereo_Hab_Sup.py
+*Aereo_Salon.py
+*Graficas_Aereo.py
+*Baja_Frecuencia_Aereo.py
+*Impactos.py
+*Baja_Frecuencia_Impacto.py
+*TR.py
 
 # Manual de usuario:
 
