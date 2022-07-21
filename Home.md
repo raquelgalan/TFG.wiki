@@ -23,7 +23,7 @@ Como se han utilizado dos librerías también se requiere la instalación de la 
 https://pypi.org/project/openpyxl/
 ```
 y la librería *Matplotlib*
-```python
+```html
 https://matplotlib.org/stable/users/installing.html
 ```
 Se han creado diferentes programas diferenciando el Aislamiento a Ruido Aéreo, Aislamiento a Ruido de Impacto y el Tiempo de Reverberación. También se tiene en cuenta los procedimientos de Baja Frecuencia del Aislamiento a Ruido Aéreo y a Ruido de Impactos.  
@@ -40,6 +40,15 @@ Los programas creados son:
 *TR.py
 
 # Manual de usuario:
+Para poder ejecutar el programa hay que seguir los siguientes pasos:
+1. Desde el siguiente [enlace](https://github.com/raquelgalan/TFG) seleccionar el botón **Code** y descargarlo en zip o sino copiar el repositorio para utilizarlo con *Viscual Code.*
+![Descargar](https://github.com/raquelgalan/TFG/blob/main/fotos/descargar.png)
+2. Abrir el terminal del ordenador, e ir hasta la ruta donde se haya guardado la carpeta en local.
+3. Ejecutar el comando:  
+```python
+raquelgalanmontes$ python3 <nombre del programa a ejecutar>
+```
+
 
 # Enlaces importantes:
 1. [Markdown](https://markdown.es)
