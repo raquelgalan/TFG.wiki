@@ -17,15 +17,18 @@ Para poder ejecutar cualquiera de los programas se necesita tener instalado el i
 ```html
 https://www.python.org/downloads/
 ```
+[python](https://www.python.org/downloads/)
 La versión actualizada de *Python* es la **3**.  
 Como se han utilizado dos librerías también se requiere la instalación de la librería *OpenPYXL* 
 ```html
 https://pypi.org/project/openpyxl/
 ```
+[openpyxl](https://pypi.org/project/openpyxl/)
 y la librería *Matplotlib*
 ```html
 https://matplotlib.org/stable/users/installing.html
 ```
+[matplotlib](https://matplotlib.org/stable/users/installing.html)
 Se han creado diferentes programas diferenciando el Aislamiento a Ruido Aéreo, Aislamiento a Ruido de Impacto y el Tiempo de Reverberación. También se tiene en cuenta los procedimientos de Baja Frecuencia del Aislamiento a Ruido Aéreo y a Ruido de Impactos.  
 Los programas creados son:
 *Aereo_Cocina.py
@@ -43,7 +46,8 @@ Los programas creados son:
 Para poder ejecutar el programa hay que seguir los siguientes pasos:
 1. Desde el siguiente [enlace](https://github.com/raquelgalan/TFG) seleccionar el botón **Code** y descargarlo en zip o sino copiar el repositorio para utilizarlo con *Viscual Code.*  
 
-![Descargar](https://github.com/raquelgalan/TFG/blob/main/fotos/descargar.png)
+![Descargar](https://github.com/raquelgalan/TFG/blob/main/fotos/descargar.png)  
+
 2. Abrir el terminal del ordenador, e ir hasta la ruta donde se haya guardado la carpeta en local.
 3. Ejecutar el comando:  
 ```python
