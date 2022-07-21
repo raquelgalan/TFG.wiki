@@ -15,7 +15,8 @@ Los diferentes programas consisten en el cálculo del Aislamiento a Ruido Aéreo
 Para poder ejecutar cualquiera de los programas se necesita tener instalado el intérprete de *Python*, para ello se facilita el siguiente enlace:
 
 ```html
-https://www.python.org/downloads/ ``` [python](https://www.python.org/downloads/)  
+https://www.python.org/downloads/ ```  
+[python](https://www.python.org/downloads/)  
 
 La versión actualizada de *Python* es la **3**.  
 Como se han utilizado dos librerías también se requiere la instalación de la librería *OpenPYXL* 
