@@ -33,16 +33,16 @@ https://matplotlib.org/stable/users/installing.html
 
 Se han creado diferentes programas diferenciando el Aislamiento a Ruido Aéreo, Aislamiento a Ruido de Impacto y el Tiempo de Reverberación. También se tiene en cuenta los procedimientos de Baja Frecuencia del Aislamiento a Ruido Aéreo y a Ruido de Impactos.  
 Los programas creados son:
-*Aereo_Cocina.py
-*Aereo_Escaleras.py
-*Aereo_Hab_Inf.py
-*Aereo_Hab_Sup.py
-*Aereo_Salon.py
-*Graficas_Aereo.py
-*Baja_Frecuencia_Aereo.py
-*Impactos.py
-*Baja_Frecuencia_Impacto.py
-*TR.py
+*Aereo_Cocina.py: Procedimiento de la norma UNE-EN ISO 16283-1 para el cálculo del Aislamiento a Ruido Aéreo de la cocina.
+*Aereo_Escaleras.py: Procedimiento de la norma UNE-EN ISO 16283-1 para el cálculo del Aislamiento a Ruido Aéreo de las escaleras.
+*Aereo_Hab_Inf.py: Procedimiento de la norma UNE-EN ISO 16283-1 para el cálculo del Aislamiento a Ruido Aéreo de la habitación inferior (vecinos).
+*Aereo_Hab_Sup.py: Procedimiento de la norma UNE-EN ISO 16283-1 para el cálculo del Aislamiento a Ruido Aéreo de la habitación superior.
+*Aereo_Salon.py: Procedimiento de la norma UNE-EN ISO 16283-1 para el cálculo del Aislamiento a Ruido Aéreo de la cocina.
+*Graficas_Aereo.py: Representación gráfica del Aislamiento a Ruido Aéreo de las todas las salas.
+*Baja_Frecuencia_Aereo.py: Procedimiento de la norma UNE-EN ISO 16283-1 del Aislamiento a Ruido Aéreo en bajas frecuencias.
+*Impactos.py: Procedimiento de la norma UNE-EN ISO 16283-2 del cálculo del aislamiento a ruido de impactos.
+*Baja_Frecuencia_Impacto.py: Procedimiento de la norma UNE-EN ISO 16283-2 del Aislamiento a Ruido de Impactos en bajas frecuencias.
+*TR.py: Procedimiento de la norma UNE-EN ISO 3382-2 del cálculo del tiempo de reverberación en recintos y sus gráficas.
 
 # Manual de usuario:
 Para poder ejecutar el programa hay que seguir los siguientes pasos:
