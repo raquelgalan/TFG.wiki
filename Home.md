@@ -14,12 +14,12 @@ Bienvenido a la wiki del TFG de Raquel
 Los diferentes programas consisten en el cálculo del Aislamiento a Ruido Aéreo y a Ruido de Impactos.  
 Para poder ejecutar cualquiera de los programas se necesita tener instalado el intérprete de *Python*, para ello se facilita el siguiente enlace:
 
-```python
+```html
 https://www.python.org/downloads/
 ```
 La versión actualizada de *Python* es la **3**.  
 Como se han utilizado dos librerías también se requiere la instalación de la librería *OpenPYXL* 
-```python
+```html
 https://pypi.org/project/openpyxl/
 ```
 y la librería *Matplotlib*
@@ -41,13 +41,15 @@ Los programas creados son:
 
 # Manual de usuario:
 Para poder ejecutar el programa hay que seguir los siguientes pasos:
-1. Desde el siguiente [enlace](https://github.com/raquelgalan/TFG) seleccionar el botón **Code** y descargarlo en zip o sino copiar el repositorio para utilizarlo con *Viscual Code.*
+1. Desde el siguiente [enlace](https://github.com/raquelgalan/TFG) seleccionar el botón **Code** y descargarlo en zip o sino copiar el repositorio para utilizarlo con *Viscual Code.*  
+
 ![Descargar](https://github.com/raquelgalan/TFG/blob/main/fotos/descargar.png)
 2. Abrir el terminal del ordenador, e ir hasta la ruta donde se haya guardado la carpeta en local.
 3. Ejecutar el comando:  
 ```python
-raquelgalanmontes$ python3 <nombre del programa a ejecutar>
+raquelgalanmontes$ python3 <nombre_del_programa_a_ejecutar>
 ```
+4. Al ser numerosos cálculos los que calcula cada programa, tarda en terminar de ejecutarse.
 
 
 # Enlaces importantes:
